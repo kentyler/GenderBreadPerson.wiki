@@ -7,6 +7,8 @@ We will walk through setting up the process for "Contact Attraction Romantic" he
 Go to setup/create/workflows & approvals/process builder.
 Click to start a new process.
 ![](http://8thfold.com/wp-content/upLoads/2016/05/new_process.png)
+If you fill out the process name field, the api process name field will automatically be filled in.
+
 Here are the names and descriptions of the five processes you will need to add. Since the process specify the flows to run (and those are already in your org) if you don't want to use my naming conventions you don't have to.
 
 **Contact_Attraction_Romantic_Default**	Triggers setting the default attraction romantic field in contact when the default checkbox is checked. Then unchecks the check box on any other contract attraction romantic records for the contact.	
