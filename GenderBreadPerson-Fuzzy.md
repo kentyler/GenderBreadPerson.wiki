@@ -10,4 +10,4 @@ Answer the questions in the install screens.
 This should install the custom fields/objects/flows that are part of the package.
 There are several steps you will need to do by hand.
 
-Step 1: Adding new fields to the Contact object layout.
+Step 1: [Adding new fields to the Contact object layout.](https://github.com/kentyler/GenderBreadPerson/wiki/Adding-new-fields-to-the-Contact-object-layout.)
