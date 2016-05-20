@@ -1,5 +1,6 @@
 Back
 
+Processes have been replaced by triggers for the time being. When it becomes possible to package processes and flows for distribution we will create a version that uses them instead of triggers. --- Ken Tyler 5/20/2016
 Each of the five new custom objects uses a process (which runs two flows) to update the "default" fields in the Contact record when a "default" checkbox is checked in one of the 5 sets of dependent records.
 
 We will walk through setting up the process for "Contact Attraction Romantic" here. The process for the other four objects is exactly the same... except the names will need to be changed.
