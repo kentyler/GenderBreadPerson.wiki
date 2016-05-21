@@ -1,5 +1,7 @@
 GenderBreadPersonFuzzy
 
+A Salesforce package that tries to embody a "[transdata](https://github.com/kentyler/GenderBreadPerson/wiki)" approach.
+
 Steps to install.
 
 Open your org.
