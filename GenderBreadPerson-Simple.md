@@ -20,3 +20,6 @@ You may also want to add the [GenderBreadPerson Preferred Pronouns](https://gith
 
 ###Notes
 If you install this package and later move to GenderBreadPerson Fuzzy, you can install that package over the top of this simpler version with losing any of your data or your contact layout.
+
+After you install you will need to add the "default" fields to the contact layout...and you will need to add the related lists. Once you have added the related lists you will have to select which fields you want to dispaly for each list.
+![Shows popup form for adding fields.](http://8thfold.com/wp-content/upLoads/2016/05/add_related_list_fields.png)
