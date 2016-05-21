@@ -17,7 +17,7 @@ There one setp you will need to do by hand.
 
 Step 1: [Adding new fields to the Contact object layout.](https://github.com/kentyler/GenderBreadPerson/wiki/Adding-new-fields-to-the-Contact-object-layout.)
 
-You may also want to add the GenderBreadPerson Preferred Pronouns package.
+You may also want to add the [GenderBreadPerson Preferred Pronouns](https://github.com/kentyler/GenderBreadPerson/wiki/GenderBreadPerson-Pronouns)
 
 This package was originally written with flows and processes doing the work to update the "default" fields on the contact record when any of the child records for the different dependent objects was selected as a default, but (at this point) they cannot be included in packages. In order to not impose the burden of having to recreate them by hand for people that want to try this out I have changed to using triggers.
 
