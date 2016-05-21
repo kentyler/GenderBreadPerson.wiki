@@ -7,3 +7,6 @@ GenderBreadPerson Fuzzy adds 5 child objects to Contact.
 * Biological Sexuality: Your biological sexuality.
 
 ![](http://8thfold.com/wp-content/upLoads/2016/05/genderbreadperson_child_objects.png)
+
+All the child objects have the same fields. Here Contact Biological Sex is used as an example.
+![](http://8thfold.com/wp-content/upLoads/2016/05/genderbreadperson_biological_sex.png)
