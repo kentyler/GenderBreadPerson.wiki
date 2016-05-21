@@ -24,8 +24,8 @@ If you install this package and later move to GenderBreadPerson Fuzzy, you can i
 After you install you will need to add the "default" fields to the contact layout.
 ![Shows the contact layout](http://8thfold.com/wp-content/upLoads/2016/05/contact_fields.png)
 
-..and you will need to add the related lists. 
+..and you will need to add the related lists to the Contact layout. 
 ![Shows adding a related list to layout](http://8thfold.com/wp-content/upLoads/2016/05/add_related_lists.png)
 
-Once you have added the related lists you will have to select which fields you want to display for each list.
+Once you have added the related lists you will have to select which fields you want to display for each list by clicking on the small wrench icon displayed next to each related list name.
 ![Shows popup form for adding fields.](http://8thfold.com/wp-content/upLoads/2016/05/add_related_list_fields.png)
