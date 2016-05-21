@@ -1,5 +1,7 @@
 Transdata: a way to look at all data inspired by the GenderBreadPerson
+
 If you think of data as the answer to a question...
+
 Then five steps of transdata.
 
 1)We do away with the principle of the excluded middle. You can have multiple answers to the same question. You can have "contradictory" answers to the same question. Example. How do you feel about our company's chances next year ? I'm really optimistic. On the other hand, I'm really pessimistic.
