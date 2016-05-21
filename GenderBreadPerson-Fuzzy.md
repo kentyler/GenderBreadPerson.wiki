@@ -1,10 +1,9 @@
-### GenderBreadPerson Fuzzy
 
 A Salesforce package that tries to embody a "[transdata](https://github.com/kentyler/GenderBreadPerson/wiki)" approach.
 
 This package installs a full set of fields to qualify its data. You do not need to use all of its complexity if it is not suitable for your organization. See the [Graceful Degredation](https://github.com/kentyler/GenderBreadPerson/wiki/Graceful-Degredation) page.
-Steps to install.
 
+#Steps to install.
 Open your org.
 Type in this URL into your browser: https://login.salesforce.com/packaging/installPackage.apexp?p0=04t36000000xLSb
 No password is required for this package.
