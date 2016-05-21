@@ -1,4 +1,4 @@
-GenderBreadPersonFuzzy
+### GenderBreadPerson Fuzzy
 
 A Salesforce package that tries to embody a "[transdata](https://github.com/kentyler/GenderBreadPerson/wiki)" approach.
 
@@ -11,7 +11,7 @@ No password is required for this package.
 
 Answer the questions in the install screens.
 
-This should install the custom fields/objects/flows that are part of the package.
+This should install the custom fields/objects/workflows/picklists/triggers that are part of the package.
 
 There one setp you will need to do by hand.
 
