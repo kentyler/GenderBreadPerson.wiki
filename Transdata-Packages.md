@@ -6,4 +6,4 @@ These are the TransData packages you can install in your Salesforce Org.
 
 [GenderBreadPerson Preferred Pronouns](https://github.com/kentyler/GenderBreadPerson/wiki/GenderBreadPerson-Pronouns)
 
-[Contact Types](https://github.com/kentyler/GenderBreadPerson/wiki/Contact-Types)
+[GenderBreadPerson Contact Types](https://github.com/kentyler/GenderBreadPerson/wiki/Contact-Types)
