@@ -4,6 +4,6 @@ GenderBreadPerson Simple
 
 [GenderBreadPerson Fuzzy](https://github.com/kentyler/GenderBreadPerson/wiki/GenderBreadPerson-Fuzzy)
 
-GenderBreadPerson Preferred Pronouns
+[GenderBreadPerson Preferred Pronouns](https://github.com/kentyler/GenderBreadPerson/wiki/GenderBreadPerson-Pronouns)
 
 [Contact Types](https://github.com/kentyler/GenderBreadPerson/wiki/Contact-Types)
