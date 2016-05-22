@@ -1,6 +1,7 @@
 This project started out as an attempt to add gender/sexual preferece data to Salesforce....
+I was greatly inspired by information i found at  [GenderBreadPerson](http://itspronouncedmetrosexual.com/2015/03/the-genderbread-person-v3/)
 
-It developed into what I call "TransData": a way to look at all data inspired by the [GenderBreadPerson](http://itspronouncedmetrosexual.com/2015/03/the-genderbread-person-v3/)
+As I worked the original idea developed into a way to look at ALL data and not just data about sexuality and gender. I call this approach--- "TransData"
 
 [See all TransData packages.](https://github.com/kentyler/GenderBreadPerson/wiki/Transdata-Packages).
 
